@@ -42,15 +42,15 @@ export default function Footer() {
             </p>
             <div className="rf-footer__social">
               {['LinkedIn', 'Instagram', 'Facebook'].map((name) => (
-                <a
+                <button
                   key={name}
-                  href="#"
+                  type="button"
                   className="rf-footer__social-link"
                   aria-label={`Rathna Fence on ${name}`}
                   title={name}
                 >
                   {name.slice(0, 2).toUpperCase()}
-                </a>
+                </button>
               ))}
             </div>
           </div>

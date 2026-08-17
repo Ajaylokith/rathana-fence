@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useState } from 'react';
 import { FiCamera, FiCheckCircle, FiShield, FiUploadCloud, FiZap } from 'react-icons/fi';
 import {
   Button,
