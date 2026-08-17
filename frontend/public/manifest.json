@@ -1,0 +1,17 @@
+{
+  "short_name": "Rathna Fence",
+  "name": "Rathna Fence — Premium Fencing Solutions",
+  "description": "Premium fencing solutions in South India since 2009. Chain-link, ornamental iron, wooden, electric fencing and automated gates.",
+  "start_url": "/home",
+  "display": "standalone",
+  "background_color": "#0a2014",
+  "theme_color": "#145333",
+  "icons": [
+    {
+      "src": "/fence_hero.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

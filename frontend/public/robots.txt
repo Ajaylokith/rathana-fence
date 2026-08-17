@@ -1,0 +1,11 @@
+# Rathna Fence — allow search engines to index public pages
+User-agent: *
+Allow: /home
+Allow: /gallery
+Allow: /contact
+Allow: /login
+Allow: /register
+Disallow: /admin
+Disallow: /customer
+
+Sitemap: /sitemap.xml
